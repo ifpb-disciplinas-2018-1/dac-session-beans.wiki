@@ -21,7 +21,7 @@ class Contato{
 * **RF06**: Excluir um contato existente.
 
 **Observações:**
-* **RF02** e **RF03** devem estar disponíveis, também, no módulo jse (_standalone_).
+* **RF01** e **RF02** devem estar disponíveis, também, no módulo jse (_standalone_).
 * tecnologias (lógica de negócio): EJB;
 * infraestrutura: Docker;
 * equipe: dois alunos;
